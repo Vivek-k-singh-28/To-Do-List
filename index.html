@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>✅TO DO LIST</h1>
+      <button id="theme-toggle">🌙</button>
+    </header>
+
+    <div class="task-input-container">
+      <input id="task-input" type="text" placeholder="Add a new task...">
+      <button id="add-task">Add</button>
+    </div>
+
+    <ul id="task-list"></ul>
+<footer>
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="completed">Completed</button>
+  </div>
+  <div class="actions">
+    <button id="clear-completed">Clear Completed</button>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+  <p id="progress"></p>
+</footer>
+
+      <p id="progress"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
